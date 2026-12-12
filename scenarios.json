@@ -1,0 +1,51 @@
+{
+  "method": "EphemerisPositions",
+  "scenarios": {
+    "mars-on-two-dates": {
+      "question": "Where was Mars at the start of January 2000?",
+      "read": "Use longitude to place Mars along the ecliptic and speed to see how it was moving. Compare with the second date.",
+      "show": [
+        "timeUtc",
+        "frame",
+        "positions"
+      ],
+      "parameters": {
+        "time": "2000-01-01T12:00:00Z",
+        "objects": [
+          "Mars"
+        ]
+      }
+    },
+    "mars-next-week": {
+      "question": "Where was Mars one week later?",
+      "read": "Compare the longitude with the first date. A crossing at 360 degrees wraps back to zero.",
+      "show": [
+        "timeUtc",
+        "frame",
+        "positions"
+      ],
+      "parameters": {
+        "time": "2000-01-08T12:00:00Z",
+        "objects": [
+          "Mars"
+        ]
+      }
+    },
+    "find-sirius": {
+      "question": "Where do I plot Sirius on an equatorial star chart?",
+      "read": "Read right ascension and declination in degrees from the position row.",
+      "show": [
+        "timeUtc",
+        "frame",
+        "positions"
+      ],
+      "parameters": {
+        "time": "2024-01-01T00:00:00Z",
+        "objects": [
+          "star:Sirius"
+        ],
+        "frame": "Equatorial"
+      }
+    }
+  }
+}
