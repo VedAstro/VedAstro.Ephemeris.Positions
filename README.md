@@ -29,7 +29,7 @@ Run the commands from this repository. Replace `mars-on-two-dates` with any scen
 
 ### Python
 
-Use Python 3.10+ and Git. Activate a virtual environment before installing.
+Use Python 3.10 or later. Activate a virtual environment before installing.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -38,10 +38,10 @@ python run.py mars-on-two-dates
 
 ### Node.js
 
-Use Node.js 22+ and Git.
+Use Node.js 22 or later.
 
 ```sh
-npm install
+npm ci
 node run.cjs mars-on-two-dates
 ```
 
@@ -76,7 +76,7 @@ dart run run.dart mars-on-two-dates
 
 ### PHP
 
-Use PHP 8.1 or later with HTTPS support and Git.
+Use PHP 8.1 or later with the OpenSSL extension enabled and Git.
 
 ```sh
 git clone https://github.com/VedAstro/VedAstro.PHP.git .sdk-php
