@@ -10,7 +10,7 @@ Get longitude, latitude, distance, and velocity for planets, fixed stars, lunar 
 | --- | --- | --- |
 | `mars-on-two-dates` | Where was Mars at the start of January 2000? | Use longitude to place Mars along the ecliptic and speed to see how it was moving. Compare with the second date. |
 | `mars-next-week` | Where was Mars one week later? | Compare the longitude with the first date. A crossing at 360 degrees wraps back to zero. |
-| `find-sirius` | Where do I plot Sirius on an equatorial star chart? | Read right ascension and declination in degrees from the position row. |
+| `plot-mars` | Where do I plot Mars on an equatorial star chart? | Read the right ascension and declination in degrees from the position row. |
 
 For the first scenario, the SDK calls `EphemerisPositions` with the following parameters. Edit [scenarios.json](scenarios.json) to try your own inputs. Times with a trailing `Z` are in UTC.
 

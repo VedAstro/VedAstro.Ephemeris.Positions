@@ -31,9 +31,9 @@
         ]
       }
     },
-    "find-sirius": {
-      "question": "Where do I plot Sirius on an equatorial star chart?",
-      "read": "Read right ascension and declination in degrees from the position row.",
+    "plot-mars": {
+      "question": "Where do I plot Mars on an equatorial star chart?",
+      "read": "Read the right ascension and declination in degrees from the position row.",
       "show": [
         "timeUtc",
         "frame",
@@ -42,7 +42,7 @@
       "parameters": {
         "time": "2024-01-01T00:00:00Z",
         "objects": [
-          "star:Sirius"
+          "Mars"
         ],
         "frame": "Equatorial"
       }
