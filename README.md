@@ -6,6 +6,16 @@ Build a sky chart or track a planet over time. Get ecliptic and equatorial posit
 
 **[Try the API builder ↗](https://vedastro.org/Swiss-Ephemeris-Planetary-Positions-Fixed-Stars-Free-API-Builder.html)** · [Pick a scenario](#-pick-a-scenario) · [Run an example](#-run-an-example) · [Read a result](#-read-a-result)
 
+## Where is a planet, and which way is it moving?
+
+A planet’s ecliptic longitude locates it along the zodiac, while latitude measures its angle above or below the ecliptic. A position alone gives a point on a chart. Adding speed tells a charting app which way the point is moving at that instant. [Swiss Ephemeris position and speed components](https://www.astro.com/swisseph/swephprg.htm#position-and-speed-double-xx6).
+
+### Drawing a track across the sky
+
+Request the same body on successive dates with the same origin and coordinate frame. Plot the positions in time order. In geocentric ecliptic coordinates, a negative longitude speed identifies retrograde motion. Near 0°, unwrap the longitude before drawing a line so the track crosses the boundary smoothly.
+
+For a production integration, see [API pricing and key purchase options](https://vedastro.org/Developer-API-Pricing.html).
+
 ## 🚀 Run an example
 
 Clone this repo, then run either set of commands from its root. The examples use the official SDKs and work on the public free tier. Pick any scenario name from the list below.
